@@ -1,0 +1,1 @@
+Objetivo do projeto é aprendizagem e organização de código.
